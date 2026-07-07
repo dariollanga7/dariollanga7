@@ -46,7 +46,7 @@ Arduino • ESP32 • Raspberry Pi • PLC Siemens • Cisco Packet Tracer • A
 
 ## 📫 Contacto
 
-📧 dariollanga@dominio.com
+📧 dariollanga@gmail.com
 
 LinkedIn:
 https://linkedin.com/in/dariollanga
